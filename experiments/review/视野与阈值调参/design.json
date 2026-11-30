@@ -1,0 +1,8 @@
+{
+ "scope":"Post-hoc development analysis on previously exposed 116 tiles. Selection unit is species, all seeds held together. No fresh external test.",
+ "methods":{"glf":[0.5,0.3,0.7],"aligned":[0.72,0.30857142857142855,1.68]},
+ "meaning":"Whole-view weight for GLF and whole-view coefficient for original aligned triangular taper respectively. Change whole-to-local odds by factors 3/7 and 7/3 in both models. Original operating point listed first.",
+ "thresholds":[0.5,0.45,0.55],"minimum_area":256,"seeds":[731,17,42,103,211],
+ "selection":"Per budget per method, separately choose highest mean of 9 tuning species x 5 seeds, each equally weighted. Hold out all evaluation images of tenth species; ten rotations. Ties prefer lower index weight, then lower index threshold. Fixed original weights and thresholds must reproduce archived TP/FP/FN for every image. Same heads, frozen features, unchanged valid masks and count definitions.",
+ "comparison":"Primary: held-out GLF minus held-out aligned (both tuned). Secondary: fixed-to-tuned within each family; seed731 historical direct DINOv3 with prototype and 400 steps compared only at same seed. Report positive and negative species. No selection by test seed. Three budgets must each have positive macro difference to claim descriptive all-budget lead; do not infer independent performance. Stop after this grid and report all."
+}

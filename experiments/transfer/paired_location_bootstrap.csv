@@ -1,0 +1,9 @@
+﻿dataset,output_level,arm_A,arm_B,locations,images,point_delta_iou_pp,ci025_pp,ci975_pp,draws,defined_draws,master_seed,interpretation
+AqUavplant,automatic_teacher,GLF,strong,3,197,8.006949760802218,0.0,20.588986110723905,2000,2000,2026112307,少量地点，条件性描述
+UAV-SaSeg,automatic_teacher,GLF,strong,1,358,-3.5661741427163163,,,0,0,2026112307,单正射，无地点重采样区间
+AqUavplant,source_supervised_student,GLF,strong,3,197,0.0123758198466105,0.0,0.0732038586070862,2000,2000,2026112307,少量地点，条件性描述
+AqUavplant,source_supervised_student,GLF,risk,3,197,-0.0046744168591981,-0.0342528520872301,0.022642792752451,2000,2000,2026112307,少量地点，条件性描述
+AqUavplant,source_supervised_student,strong,risk,3,197,-0.0170502367058087,-0.1074567106943164,0.0191375037031673,2000,2000,2026112307,少量地点，条件性描述
+UAV-SaSeg,source_supervised_student,GLF,strong,1,358,3.844736967537026,,,0,0,2026112307,单正射，无地点重采样区间
+UAV-SaSeg,source_supervised_student,GLF,risk,1,358,1.819921885244544,,,0,0,2026112307,单正射，无地点重采样区间
+UAV-SaSeg,source_supervised_student,strong,risk,1,358,-2.0248150822924837,,,0,0,2026112307,单正射，无地点重采样区间

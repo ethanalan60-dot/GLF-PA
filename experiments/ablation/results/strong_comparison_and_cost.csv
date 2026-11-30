@@ -1,0 +1,5 @@
+﻿species,support,query,strong_iou,GLF_soft_iou,strong_minus_GLF_pp,strong_new_fits,reused_checkpoint_sha256,score_manifest,source_seed,source_fit_seconds,new_soft_fits,new_hard_fits,model
+狐尾藻,16,12,0.8989288514689304,0.8977234023367319,0.1205449132198555,0,b47425a9a76e244d14cb3eacee141b3b47e3599b674401d13f7079966b946c25,result.json,731,unrecorded,0,1,original five-view DINOv3 Probe; 400 steps; pure support cell sampling
+飞机草,16,10,0.7632610879105663,0.7569689655334977,0.6292122377068665,0,60ed6895be694b6f78dc93461e03f76c49ce044012b8b3c2097b549af945dec3,result.json,731,unrecorded,0,1,original five-view DINOv3 Probe; 400 steps; pure support cell sampling
+刺萼龙葵,16,10,0.959071461307151,0.9541276329228181,0.4943828384332938,0,6ed142bf756b74089a6839ea12978849fbcaea1a80c2b118c14443e2a969f930,result.json,731,unrecorded,0,1,original five-view DINOv3 Probe; 400 steps; pure support cell sampling
+加拿大一枝黄花,16,12,0.7989452151013623,0.7954817713301858,0.34634437711764665,0,89e3f08ae659480a017414ffe43af5835141c782527d09a5a1a7ecd94605574c,result.json,731,unrecorded,0,1,original five-view DINOv3 Probe; 400 steps; pure support cell sampling

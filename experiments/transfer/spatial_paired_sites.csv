@@ -1,0 +1,25 @@
+﻿comparison,dataset,site,GLF,risk,strong,GLF_minus_strong_pp,risk_minus_GLF_pp
+源学生直迁,AqUavplant,BAU Botanical Garden,0.001028109232753,0.0013134879315866,0.001079955453149,-0.0051846220395999,0.02853786988336
+源学生直迁,AqUavplant,BAU Museum,0.0,0.0,0.0,0.0,0.0
+源学生直迁,AqUavplant,Shapla Bil 1,0.0,0.0,0.0,0.0,0.0
+源学生直迁,AqUavplant,Shapla Bil 2,0.0,0.0,0.0,0.0,0.0
+源学生直迁,AqUavplant,Shapla Bil 3,0.0,0.0,0.0,0.0,0.0
+源学生直迁,AqUavplant,Shapla Bil 4,0.0,0.0,0.0,0.0,0.0
+源学生直迁,AqUavplant,Zinda Park 1,0.0444300926596684,0.0446699606818298,0.0450067518007628,-0.05766591410944,0.0239868022161401
+源学生直迁,AqUavplant,Zinda Park 2,0.0015849578580632,0.001463636871249,0.0015959813728676,-0.00110235148044,-0.01213209868142
+源学生直迁,AqUavplant,Zinda Park 3,0.0,0.0,0.0,0.0,0.0
+源学生直迁,UAV-SaSeg,Sanmen_single_DOM,0.2041026517925229,0.2223018706449683,0.2425500214678931,-3.844736967537018,1.819921885244541
+源教师直迁,AqUavplant,BAU Botanical Garden,0.0149085773534569,,0.0235868901777419,-0.8678312824285,
+源教师直迁,AqUavplant,BAU Museum,0.0,,0.0,0.0,
+源教师直迁,AqUavplant,Shapla Bil 1,0.0,,,,
+源教师直迁,AqUavplant,Shapla Bil 2,0.0,,,,
+源教师直迁,AqUavplant,Shapla Bil 3,0.0,,0.0,0.0,
+源教师直迁,AqUavplant,Shapla Bil 4,0.0,,,,
+源教师直迁,AqUavplant,Zinda Park 1,0.176556180655466,,0.3233239588516861,-14.676777819622007,
+源教师直迁,AqUavplant,Zinda Park 2,0.0085853067087353,,0.0058539668159534,0.27313398927819,
+源教师直迁,AqUavplant,Zinda Park 3,0.0,,0.0,0.0,
+源教师直迁,UAV-SaSeg,Sanmen_single_DOM,0.4602111399948062,,0.424549398567643,3.5661741427163163,
+目标支持适配,AqUavplant,Shapla Bil 3,0.0,,,,
+目标支持适配,AqUavplant,Shapla Bil 4,0.0,,,,
+目标支持适配,AqUavplant,Zinda Park 1,0.5462335076642438,,,,
+目标支持适配,AqUavplant,Zinda Park 2,0.4699481252428989,,,,

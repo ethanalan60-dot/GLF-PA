@@ -1,0 +1,14 @@
+{
+  "candidates": [
+    0,
+    512,
+    384
+  ],
+  "trigger": "Run only if the disagreement-pooling round falls below two winning budgets. This is a separate final scale experiment. No additional development sweep on these same 116 images after this round.",
+  "question": "Could previously unavailable finer-scale image detail improve patch segmentation more than changing weights on the same five predictions? Compare original five views with an additional native 512- or 384-pixel crop scale, both resized to 592. The classifiers and training labels are unchanged.",
+  "views": "Each extra scale consists of 3x3 crops including first, midpoint and last valid offset on both axes, covering the entire 1024 tile. Original full-view feature is reused. Equal-weight average of the original native probability and the same family's new-scale probability map before its inherited colour guidance and threshold. This gives both methods exactly the same native RGB, geometry, number of encoder passes, and model weights. Direct readout keeps its own triangular taper and quarter-resolution canvas; each scale normalized separately.",
+  "choices": "Start from the first guided round's other-nine-selected (weight,threshold,radius) for each left-out species. Equal opportunities for no new scale, 512, 384 for each family; on those same other nine species and their five seeds choose highest macro IoU. Apply selection to the held species, shared across seeds. Default wins ties. Keep original arithmetic pooling throughout this distinct branch. No picking of rounds per K.",
+  "cost": "0 new fits; if extra scale chosen, 9 extra frozen encoder evaluations per tile, giving 14 distinct views versus 5. Diagnostic extraction covers both candidates, 18 extra views x116 images=2088. All-image extra feature cache is image-only; no new manual labels or real human timing.",
+  "criterion": "Descriptive win on a K only if current five-seed GLF mean is above current symmetric DINO and all previously achieved tuned matched DINO macro means (original, guided, disagreement). Report matched paires, negative species, 113-tile overlap sensitivity, historical seed731 separately; no external inference.",
+  "additional_reference": "引导滤波与分歧融合"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "既有源/数据/aligned.npz",
+  "sha256": "ac4c4d8167b30fdc4d6b483089fca0759e2ff895b52bfd3ce4bcd79ad7ede6e3",
+  "support": "117-002",
+  "query": "117-001",
+  "feature_channel_shape": [
+    37,
+    37
+  ],
+  "coverage_crop": [
+    140,
+    43,
+    148,
+    51
+  ],
+  "physical_mm": [
+    155,
+    143
+  ],
+  "final_mask_mismatched_pixels": 0
+}

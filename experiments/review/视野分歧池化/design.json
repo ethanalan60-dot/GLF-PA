@@ -1,0 +1,9 @@
+{
+ "candidates":[0,1,2],"additional_reference":"引导滤波与分歧融合",
+ "trigger":"Run only if first new experiment yields fewer than two wins on predefined comparison. Same 150 heads, 116 development tiles, ten LOSO selection folds. Historical and preceding results are retained.",
+ "0":"Arithmetic view probability fusion as previously selected. Reproduce the preceding exact per-image counts for each inherited operating point.",
+ "1":"Pool per-view log odds clipped to [-6,6] with the same spatial weights; transform back to probability. For GLF use native whole and already Hann-stitched local probability. For aligned DINO use the existing quarter-resolution triangular multi-window canvas at its actual per-view weights. The switch changes how confident but disagreeing views are combined.",
+ "2":"Weighted mean plus 0.35 times weighted standard deviation of input probabilities, clipped to [0,1]. Raises probabilities only where views disagree; may recover foreground at cost of FP. Same strength and same two new pooled variants for both families.",
+ "order":"Keep each fold's old weight and threshold, and its r=0/6/18 previously selected solely from the other nine species. Apply pool first, inherited colour refinement second, threshold last. For this shared fold-specific triplet evaluate the two variants and identity on the other nine species, all five seeds equally weighted. Select highest macro IoU; tie prefer 0 then 1 then 2. Apply once to held species, all seeds. Do not select using other folds' evaluation-specific parameters.",
+ "criterion":"On each K count win only if new GLF macro exceeds new tuned aligned DINO as well as the previous guided and original tuned aligned DINO. Report all three budgets from this rule without picking stages across K. Check 113 images with the same choices. No new training, labels, spatial splits, test pools or post-hoc per-seed optima."
+}

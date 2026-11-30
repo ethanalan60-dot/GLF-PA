@@ -1,0 +1,72 @@
+[
+  {
+    "file": "dataset-01.zip",
+    "species": "狐尾藻",
+    "tiles": 60,
+    "bytes": 110792909,
+    "sha256": "4099a1a12ca8ce3e605aa70c7b45311992ab602750194ccca1e43bf07a2f2025"
+  },
+  {
+    "file": "dataset-02.zip",
+    "species": "飞机草",
+    "tiles": 81,
+    "bytes": 196791186,
+    "sha256": "56d2e836f172121a4874cc0bd0d55f16d8519f8395e8ddab0c6646bae0decbe0"
+  },
+  {
+    "file": "dataset-03.zip",
+    "species": "互花米草",
+    "tiles": 120,
+    "bytes": 279927653,
+    "sha256": "371e960c8e6c2b68ba79fcd7b275a700049c95d091aa96d21ffa3a5133dafc35"
+  },
+  {
+    "file": "dataset-04.zip",
+    "species": "刺萼龙葵",
+    "tiles": 120,
+    "bytes": 282859433,
+    "sha256": "98e30d48ee63f584b04e61285ba5ecfa0cb28d312e94ef7e5fbc1c37bfdaad59"
+  },
+  {
+    "file": "dataset-05.zip",
+    "species": "凤眼莲",
+    "tiles": 120,
+    "bytes": 308850190,
+    "sha256": "de99987fc8699244ae2213b25a52982ccb37e8c158c758e9a710cb6fc948007d"
+  },
+  {
+    "file": "dataset-06.zip",
+    "species": "薇甘菊",
+    "tiles": 120,
+    "bytes": 298008459,
+    "sha256": "12e17541976416a3bb6fd9612f82c69a891a891e05cd952ed713a3ad3ea47d17"
+  },
+  {
+    "file": "dataset-07.zip",
+    "species": "长刺蒺藜草",
+    "tiles": 120,
+    "bytes": 295706060,
+    "sha256": "57e0642b26f07996d7cd3b539399c14a81947acbeddd378dac349910b171336d"
+  },
+  {
+    "file": "dataset-08.zip",
+    "species": "田菁",
+    "tiles": 120,
+    "bytes": 265274305,
+    "sha256": "856ce427e907a5c8de996df98f99d3ef421e84bd8639ff4c96ac274a883ed94a"
+  },
+  {
+    "file": "dataset-09.zip",
+    "species": "加拿大一枝黄花",
+    "tiles": 120,
+    "bytes": 294984633,
+    "sha256": "0660a8b0bb8b618971cda7aa66a83d02d43c295cd99acdf788a880de97e38589"
+  },
+  {
+    "file": "dataset-10.zip",
+    "species": "反枝苋",
+    "tiles": 120,
+    "bytes": 277164832,
+    "sha256": "de673212bb07842dced9111d5767bebbe90d355d8422323e626100cac80f0448"
+  }
+]

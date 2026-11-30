@@ -1,0 +1,425 @@
+{
+  "split_sha256": "d0d07b1696d3d2191a41d64c8ecc259090d9d666846edc5859bef644580c0618",
+  "species": [
+    {
+      "species": "狐尾藻",
+      "K": 4,
+      "n": 60,
+      "support": 4,
+      "student_train": 33,
+      "test": 12,
+      "remainder": 56,
+      "excluded_spatial": 11,
+      "excluded_plots": [
+        "117"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    },
+    {
+      "species": "狐尾藻",
+      "K": 8,
+      "n": 60,
+      "support": 8,
+      "student_train": 29,
+      "test": 12,
+      "remainder": 52,
+      "excluded_spatial": 11,
+      "excluded_plots": [
+        "117"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    },
+    {
+      "species": "狐尾藻",
+      "K": 16,
+      "n": 60,
+      "support": 16,
+      "student_train": 21,
+      "test": 12,
+      "remainder": 44,
+      "excluded_spatial": 11,
+      "excluded_plots": [
+        "117"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    },
+    {
+      "species": "飞机草",
+      "K": 4,
+      "n": 81,
+      "support": 4,
+      "student_train": 67,
+      "test": 10,
+      "remainder": 77,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "024"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "飞机草",
+      "K": 8,
+      "n": 81,
+      "support": 8,
+      "student_train": 63,
+      "test": 10,
+      "remainder": 73,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "024"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "飞机草",
+      "K": 16,
+      "n": 81,
+      "support": 16,
+      "student_train": 55,
+      "test": 10,
+      "remainder": 65,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "024"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "互花米草",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 92,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "080"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "互花米草",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 88,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "080"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "互花米草",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 80,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "080"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "刺萼龙葵",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 106,
+      "test": 10,
+      "remainder": 116,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "114"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "刺萼龙葵",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 102,
+      "test": 10,
+      "remainder": 112,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "114"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "刺萼龙葵",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 94,
+      "test": 10,
+      "remainder": 104,
+      "excluded_spatial": 0,
+      "excluded_plots": [
+        "114"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "凤眼莲",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 91,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 13,
+      "excluded_plots": [
+        "020"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "凤眼莲",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 87,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 13,
+      "excluded_plots": [
+        "020"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "凤眼莲",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 79,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 13,
+      "excluded_plots": [
+        "020"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "薇甘菊",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 97,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 7,
+      "excluded_plots": [
+        "003"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "薇甘菊",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 93,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 7,
+      "excluded_plots": [
+        "003"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "薇甘菊",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 85,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 7,
+      "excluded_plots": [
+        "003"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "长刺蒺藜草",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 90,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 14,
+      "excluded_plots": [
+        "LS047"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "长刺蒺藜草",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 86,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 14,
+      "excluded_plots": [
+        "LS047"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "长刺蒺藜草",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 78,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 14,
+      "excluded_plots": [
+        "LS047"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "田菁",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 92,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "122"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "田菁",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 88,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "122"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "田菁",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 80,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 12,
+      "excluded_plots": [
+        "122"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "加拿大一枝黄花",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 84,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 20,
+      "excluded_plots": [
+        "065"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "加拿大一枝黄花",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 80,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 20,
+      "excluded_plots": [
+        "065"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "加拿大一枝黄花",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 72,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 20,
+      "excluded_plots": [
+        "065"
+      ],
+      "single_plot_min_edge_gap_px": null
+    },
+    {
+      "species": "反枝苋",
+      "K": 4,
+      "n": 120,
+      "support": 4,
+      "student_train": 82,
+      "test": 12,
+      "remainder": 116,
+      "excluded_spatial": 22,
+      "excluded_plots": [
+        "099"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    },
+    {
+      "species": "反枝苋",
+      "K": 8,
+      "n": 120,
+      "support": 8,
+      "student_train": 78,
+      "test": 12,
+      "remainder": 112,
+      "excluded_spatial": 22,
+      "excluded_plots": [
+        "099"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    },
+    {
+      "species": "反枝苋",
+      "K": 16,
+      "n": 120,
+      "support": 16,
+      "student_train": 70,
+      "test": 12,
+      "remainder": 104,
+      "excluded_spatial": 22,
+      "excluded_plots": [
+        "099"
+      ],
+      "single_plot_min_edge_gap_px": 2048
+    }
+  ]
+}
