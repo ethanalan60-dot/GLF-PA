@@ -50,3 +50,9 @@ python experiments/transfer/score.py PATH_TO_AQUAVPLANT_ZIP
 ~~~
 
 transfer/ 包含同一批 118 张跨地点影像的源地直用和目标地 K16 重拟合结果。评分程序校验官方原始 ZIP 的摘要，读取原生多类掩膜，以类别 27 为凤眼莲，逐张核对 TP、FP、FN，再分解 114 张阴性图上的误报。仅四张查询图含目标。压缩包由 AqUavplant 作者发布。[官方数据](https://figshare.com/articles/dataset/27019894)
+
+## 其他复现入口
+
+- 风险选区的四种排序可用 `python experiments/risk/replay_orders.py` 从冻结分数、外观向量和共同探索位置逐区重建。运行 `python experiments/risk/replay_scores.py` 可逐项复算每个队列前缀的指标与首次达标位置。
+- 生成三档预标注后，运行 `python experiments/ablation/train_error_geometry.py 狐尾藻` 可在同一 K16 划分训练边界分散、连片误差两类学生。
+- `python experiments/transfer/refit.py PATH_TO_AQUAVPLANT_ZIP` 读取预先指定的 16 张目标地支持图，使用冻结 DINOv3 特征重新拟合凤眼莲预测头，再输出 118 张跨地点查询图的预测。若只需核对论文数值，直接运行 score.py 即可。

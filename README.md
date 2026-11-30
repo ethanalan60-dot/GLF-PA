@@ -25,7 +25,7 @@ python app/predict.py examples/001_UAV_20231125_117_117_r002048_c009216_1024x102
 ~~~powershell
 $env:GLF_ENGINE_PYTHON = (Get-Command python).Source
 py -3.12 -m venv .desktop
-.desktop/Scripts/python -m pip install x-anylabeling-cvhub==4.2.1
+.desktop/Scripts/python -m pip install "x-anylabeling-cvhub[cpu]==4.2.1"
 .desktop/Scripts/python app/launch_native.py outputs/first-tile/batch.json
 ~~~
 

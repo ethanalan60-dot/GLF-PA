@@ -59,7 +59,7 @@ def schedule(seed,n,steps):
     schedule_sha=hashlib.sha256(which.tobytes()+photo.tobytes()).hexdigest()
     return torch.from_numpy(which).cuda(),torch.from_numpy(photo).cuda(),schedule_sha
 
-def train(device,method,sp,k,seed,source,split,idx,rgbcache,outdir,statepath,bind):
+def train(device,method,sp,k,seed,source,split,idx,rgbcache,outdir,statepath,bind,grid_targets=None):
     ids=split['train'];dev=split['test']
     started=time.monotonic()
     outdir.mkdir(parents=True,exist_ok=True)
@@ -87,13 +87,21 @@ def train(device,method,sp,k,seed,source,split,idx,rgbcache,outdir,statepath,bin
     ys=[];labelsha=hashlib.sha256()
     for i in ids:
         row=idx[i]
-        path=DATA/row['mask'] if source=='human' else OUT/'自动标注'/sp/f'K{k}'/(i+'.png')
-        h=sha(path)
-        if source=='human':assert h==row['mask_sha256']
+        valid=binmask(DATA/row['valid'])
+        if grid_targets is None:
+            path=DATA/row['mask'] if source=='human' else OUT/'自动标注'/sp/f'K{k}'/(i+'.png')
+            h=sha(path)
+            if source=='human':assert h==row['mask_sha256']
+            label=binmask(path)
+            assert label.shape==valid.shape
+            target=soft(label&valid)
+        else:
+            path=grid_targets[i]
+            h=sha(path)
+            target=np.load(path,allow_pickle=False)
+            assert target.dtype==np.float32 and target.shape==(320,320)
         labelsha.update((i+h).encode())
-        valid=binmask(DATA/row['valid']); label=binmask(path)
-        assert label.shape==valid.shape
-        ys.append(np.stack([soft(label&valid),soft(valid)]))
+        ys.append(np.stack([target,soft(valid)]))
     targets=torch.from_numpy(np.stack(ys)).cuda()
     state=dict(gpu=device,pid=os.getpid(),model=method,species=sp,K=k,seed=seed,labels=source,steps=steps)
     for step in range(steps):
