@@ -5,3 +5,4 @@ safetensors>=0.4
 numpy==1.26.4
 Pillow>=10
 opencv-python==4.11.0.86
+truststore>=0.9

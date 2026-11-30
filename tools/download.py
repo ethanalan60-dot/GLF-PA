@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import shutil
+import ssl
 import tempfile
 import urllib.request
 import zipfile
@@ -29,7 +30,13 @@ def fetch(url, path, sha):
         temp_path = Path(tmp.name)
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "GLF-PA-dataset"})
-        with urllib.request.urlopen(req, timeout=120) as response, temp_path.open("wb") as target:
+        try:
+            import truststore
+        except ImportError:
+            context = ssl.create_default_context()
+        else:
+            context = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        with urllib.request.urlopen(req, timeout=120, context=context) as response, temp_path.open("wb") as target:
             shutil.copyfileobj(response, target, 2**20)
         if digest(temp_path) != sha:
             raise ValueError(f"Checksum mismatch for {path.name}")
