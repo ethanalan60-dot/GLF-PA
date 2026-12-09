@@ -1,0 +1,17 @@
+[
+  {
+    "file": "risk.py",
+    "original_source": "study_tasks/risk.py",
+    "sha256": "a9415be749e938e7364dec7ec9b4fd654a4458ee6315bca3a4fd75b90a092fd6"
+  },
+  {
+    "file": "queue_build.py",
+    "original_source": "脚本/queue_build.py",
+    "sha256": "509035504bc96fd88f5b8d9e285676c840d736da9a5af39fe296aac7a8033962"
+  },
+  {
+    "file": "settings.py",
+    "original_source": "脚本/settings.py",
+    "sha256": "abaf357f2ae8362714416c5dfae9dba193801501e45c62d27d8f202dc44e8b42"
+  }
+]

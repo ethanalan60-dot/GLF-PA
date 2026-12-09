@@ -1,0 +1,168 @@
+{
+  "dataset": "EWIS1 v1, Genze, Grieb & Grimm (2026), DOI 10.17632/6j5pxgf437.1, CC BY 4.0",
+  "source": "https://data.mendeley.com/datasets/6j5pxgf437/1",
+  "cohort": "All 88 images with a deposited set of ground-truth masks, grouped by the published filename prefix without image serial number. All groups held out together. EWIS1 labels excluded from model fitting, selection and image preprocessing.",
+  "n_images": 88,
+  "groups": {
+    "Aholfing_20220525_Sorghum": 2,
+    "Loew_20220505_Maize": 4,
+    "Loew_20220509_Maize": 4,
+    "Loew_20220511_Maize": 4,
+    "Platte_20220516_Maize": 11,
+    "Platte_20220518_Maize": 3,
+    "Platte_20220520_Maize": 2,
+    "Platte_20220523_Maize": 2,
+    "img_20210629_A1_1": 4,
+    "img_20210629_A1_2": 3,
+    "img_20210629_A1_3": 3,
+    "img_20210702_A1_2": 1,
+    "img_20210705_A1_2": 1,
+    "img_20210707_A1_1": 1,
+    "img_20210708_A1_1": 1,
+    "img_20210713_B1_2": 2,
+    "img_20210713_B1_3": 2,
+    "img_20210713_B2_1": 2,
+    "img_20210713_B2_2": 1,
+    "img_20210713_B2_3": 2,
+    "img_20210713_B3_1": 2,
+    "img_20210716_B3_1": 1,
+    "img_20210810_C1_3": 2,
+    "img_20210813_C1_1": 1,
+    "img_20210813_C1_3": 1,
+    "img_20210813_C2_1": 4,
+    "img_20210813_C2_2": 2,
+    "img_20210813_C2_3": 1,
+    "img_20210813_C3_1": 2,
+    "img_20210824_D1_3": 3,
+    "img_20210827_D1_2": 1,
+    "img_20210827_D1_3": 2,
+    "img_20210831_D1_2": 1,
+    "img_20210831_D1_3": 2,
+    "img_20210903_D1_3": 4,
+    "img_20210907_D1_2": 1,
+    "img_20210914_D1_3": 1,
+    "img_20210914_D2_2": 1,
+    "img_20210917_D2_2": 1
+  },
+  "crop_names_from_filenames": {
+    "Sorghum": 2,
+    "Maize": 30,
+    "unspecified": 56
+  },
+  "dates": [
+    "20210629",
+    "20210702",
+    "20210705",
+    "20210707",
+    "20210708",
+    "20210713",
+    "20210716",
+    "20210810",
+    "20210813",
+    "20210824",
+    "20210827",
+    "20210831",
+    "20210903",
+    "20210907",
+    "20210914",
+    "20210917",
+    "20220505",
+    "20220509",
+    "20220511",
+    "20220516",
+    "20220518",
+    "20220520",
+    "20220523",
+    "20220525"
+  ],
+  "geometry": "RGB is resized by area averaging to 0.4 native width and height, rounded to the nearest pixel, to approximately match the nominal training ground sampling distance (1 mm EWIS1 and 2.5 mm WeedsGalore). The resized image receives a minimum number of 600 × 600 tiles in each dimension that covers the entire image, with uniformly spaced rounded starting positions. Overlapping pixels belong to the closest tile center (cuts halfway between centers).",
+  "windows": [
+    [
+      0,
+      600,
+      0,
+      600
+    ],
+    [
+      0,
+      375,
+      0,
+      375
+    ],
+    [
+      0,
+      375,
+      225,
+      600
+    ],
+    [
+      225,
+      600,
+      0,
+      375
+    ],
+    [
+      225,
+      600,
+      225,
+      600
+    ],
+    [
+      0,
+      225,
+      0,
+      225
+    ],
+    [
+      0,
+      225,
+      188,
+      413
+    ],
+    [
+      0,
+      225,
+      375,
+      600
+    ],
+    [
+      188,
+      413,
+      0,
+      225
+    ],
+    [
+      188,
+      413,
+      188,
+      413
+    ],
+    [
+      188,
+      413,
+      375,
+      600
+    ],
+    [
+      375,
+      600,
+      0,
+      225
+    ],
+    [
+      375,
+      600,
+      188,
+      413
+    ],
+    [
+      375,
+      600,
+      375,
+      600
+    ]
+  ],
+  "roster_sha256": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859",
+  "evaluation": "Use nearest-exact resizing of predicted bitmaps onto the native reference raster. Report pooled pixel IoU, each group, each support draw, per-image weed cover error and crop-pixel false positive fraction. Native ground sampling distances are approximate, so percentage-point cover difference is primary for area error.",
+  "gt_legend": "Publisher: crop RGB 31,119,180; weed RGB 255,127,14; transparent background. If exported edges contain intermediate colors, foreground = alpha >= 128; classify nontransparent samples by nearest of the two published RGB colors (Euclidean RGB). Record exact-color and alpha counts."
+}

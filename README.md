@@ -47,3 +47,7 @@ py -3.12 -m venv .desktop
 ## 许可与来源
 
 本项目代码按 [GNU GPL v3](LICENSE) 发布。自建数据的使用和署名见 [数据说明](dataset/README.md)。桌面主画布来自 [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling)。DINOv3 骨干及涉及该模型的使用受 [DINOv3 License](models/weights/dinov3_vitl16_lvd1689m/LICENSE.md) 约束。公开外部数据与第三方模型保留各自的许可，来源及版本见 [依赖与致谢](CREDITS.md)。
+
+## MorphoGLF and PlantPatch-10
+
+The ten-species UAV plant patch segmentation dataset is named **PlantPatch-10**. It contains 1,101 manually reviewed tiles from 33 orthomosaics. [Dataset download and terms](https://github.com/ethanalan60-dot/GLF-PA/releases/tag/dataset-v1.0) · [MorphoGLF code and examples](MorphoGLF/README.md)

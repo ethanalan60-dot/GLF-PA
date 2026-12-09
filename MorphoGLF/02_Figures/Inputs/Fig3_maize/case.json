@@ -1,0 +1,18 @@
+{
+  "id": "2023-05-25_0969",
+  "K": 16,
+  "seed": 17,
+  "median_delta": 4.544062251515548,
+  "matched_IoU": 3.586497890295359,
+  "morph_IoU": 7.910750507099391,
+  "source_files": [
+    "semantics/2023-05-25_0969.png",
+    "rgb/2023-05-25_0969.png",
+    "five/2023-05-25_0969.npy",
+    "five/2023-05-25_0969.npy",
+    "features/2023-05-25_0969.pt",
+    "features_fine225/2023-05-25_0969.pt",
+    "s17_k16_soft/head.pt",
+    "matched_points/per_tile.csv"
+  ]
+}

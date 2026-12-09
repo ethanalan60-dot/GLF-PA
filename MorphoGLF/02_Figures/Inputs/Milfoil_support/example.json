@@ -1,0 +1,17 @@
+{
+  "task_fraction": 0.0779187228827874,
+  "shown": {
+    "tile": "UAV_20231125_117_117_r011264_c007168_1024x1024",
+    "edge": 21314,
+    "foreground": 664307,
+    "fraction": 0.032084563311842264,
+    "rgb": "狐尾藻/009_UAV_20231125_117_117_r011264_c007168_1024x1024.png",
+    "mask": "狐尾藻/009_UAV_20231125_117_117_r011264_c007168_1024x1024.png",
+    "valid": "狐尾藻/009_UAV_20231125_117_117_r011264_c007168_1024x1024.png",
+    "rgb_sha": "15f306b310de8ff43d2441bf9161628eba7a295d4a4f0925c3e03668d8f659cd",
+    "mask_sha": "064b5a22956a892ba0f63b872aa516753c40c56931d67e5119d2f2ee47a4060b",
+    "valid_sha": "92d103ae3b35360d5c817ca0287ddaf222ce4889a230003c99128f0c56eef900"
+  },
+  "rule": "Among nonempty support masks, closest individual edge fraction to the pooled support fraction; lexical ID breaks ties.",
+  "radius": "sqrt(HW)/74"
+}

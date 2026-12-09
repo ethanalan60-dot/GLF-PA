@@ -1,0 +1,31 @@
+{
+  "thresholds": [
+    0.5,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8
+  ],
+  "selection": "Pooled OOF support Jaccard by arm and support list on fixed [2::4,2::4] cells. Prioritize 0.5 in ties. Morphology calculated from each fold training subset only.",
+  "arms": [
+    "aligned",
+    "near",
+    "fine",
+    "fine_boundary",
+    "ridge",
+    "ridge_fine",
+    "equal14",
+    "shared_combined",
+    "equal14_ridge_linear",
+    "shared_combined_ridge_linear",
+    "shared_combined_ridge_all"
+  ],
+  "source_sha": "12a2b17eaac16ccd6f868cfbe4d053d57dda380b9f58440bcceee1f7dab19a63",
+  "validation_uses": "query labels used only for scoring each fixed and each support-derived operating point"
+}

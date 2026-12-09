@@ -1,0 +1,36 @@
+{
+  "train_scene": "004",
+  "test_scene": "003",
+  "train_grid": [
+    0.010740000000000001,
+    0.0,
+    357759.68072,
+    0.0,
+    -0.010740000000000001,
+    5608930.4877,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "test_grid": [
+    0.009930000000000001,
+    0.0,
+    357773.9197,
+    0.0,
+    -0.009930000000000001,
+    5608946.94978,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "CRS": "EPSG:32632",
+  "all_003_valid_pixels": 13265554,
+  "overlap_of_full_valid_003_and004_pixels": 7143668,
+  "overlap_m2": 704.4006687732002,
+  "holdout_selected_pixels": 10514360,
+  "holdout_area_m2": 1036.7674163640004,
+  "west_support_easting_max": 357782.87375,
+  "east_query_easting_min": 357787.87375,
+  "buffer_m": 5,
+  "scope": "Two RedEdge maps of one German field; pixel-disjoint buffered held-out eastern part. Full 003 also mapped and separately described."
+}

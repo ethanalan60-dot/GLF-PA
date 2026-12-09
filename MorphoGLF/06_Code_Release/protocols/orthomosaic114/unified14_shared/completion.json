@@ -1,0 +1,26 @@
+{
+  "source": "975635d7203c5ebb439eafcf74b7ee2d987e0582a24dacf351e28de70c16bea3",
+  "source_crs": "EPSG:32650",
+  "grid_tiles": 1302,
+  "valid_area_m2": 6563.565693181673,
+  "native_pixel_m2": 1.0832454344090764e-05,
+  "outputs": {
+    "aligned": "b4bb5ed31789508b231345afb0ae705a438565492ccd6e31720b6a9019aaf176",
+    "near_aligned": "cf49600eab14b702287b8af616b9b04645e0c03bc7ac23722c699cc714891c0e",
+    "equal14": "85bcbdf16adad93b03b0c00b60740c097f490951a48534ae8d4b1d13200f3fbf",
+    "fine": "1a8f520591e25b1a6b219e212f3f0918f041a5b7541df76cbf5575866a20299f",
+    "fine_direct_anyup": "40d28c8fd59bfc692588899b3882d47a9c8abacd009506c639c9cf837f64bb3a",
+    "fine_boundary": "c87dfad465b4606bb155e7253edac8f460aefe1d859c0e7feffd6873844fed9c",
+    "scale_only": "2d67b19515bdadd5c5e7de36c515c6e1afd4e3c0da7823b9d826e22e4cfb87d9",
+    "coarse_only": "87bf22fb260136037eceab48232fe491ab72180d4c81fa46c0ea111184b22c11",
+    "boundary_only": "5af0aaf0e141dcf214aa3a377ede354e3812d848e426de9d7a0b90592efc7b39",
+    "combined": "a35a7afc6bfe5a5d32fb365cc67dc76a8a1ceacb74bbc19386680195b7c40fed",
+    "shared_anchor": "39d25c6573a2fbb270a3ec05742d63a70b83e94dbae8712943a7eec83a704ad5",
+    "shared_near": "81d1e03f5d051fffeefb849af39322388010d2defe498e254349b86f50813c25",
+    "shared_scale": "fabf319d1eff442a6f724f60545c94d74e3b193f589b2f6fde035d65cbad0ff3",
+    "shared_near_scale": "78abeab8d7ae049a2a5ed28b305c1e4f7ac522a3b5b29719c81b9c51fb510c57",
+    "shared_edge_scale": "4f0efc213d25b075fb9710c40d2c430727a83060553ea29a012d1c115c512529",
+    "shared_combined": "10364b2115e99115eec2cd8c48ded65709175ed7327352b9f651eae4a7a9de0d"
+  },
+  "seconds": 3561.6499333381653
+}

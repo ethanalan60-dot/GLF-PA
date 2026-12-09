@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "protocol_sha256": "8bd8624b1f80dc13891a3191ffbcf19a73146ee5885d2c26639db1e820721e2e",
+  "species": {
+    "狐尾藻": {
+      "4": {
+        "file": "heads/s01_k4.safetensors",
+        "sha256": "72d683b1b13a85faeefe16acdb7e18e5823b6aa6eb64dff098d05a7551682605",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "9071bc21ae196bd50d55e90f0d76d966d4aed2a7010719ef3bc468603b475e96"
+      },
+      "8": {
+        "file": "heads/s01_k8.safetensors",
+        "sha256": "32a3c7a38a24e2ecc3f01105fe665be5205d805c833818872a652a8dc5a7cf9c",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "cdfda44a04d6f9837243cfc8195387f36ee6a6f6f3927dd6d64d5819510d835f"
+      },
+      "16": {
+        "file": "heads/s01_k16.safetensors",
+        "sha256": "3ec874c9bdcf448cb7ea2d1718e2eb74a91359585474f4ffae6002ffd03533ef",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "3436e2ae6e33bb9c8a463b6de278c634887603ef74181a3c7d75d17398a93346"
+      }
+    },
+    "飞机草": {
+      "4": {
+        "file": "heads/s02_k4.safetensors",
+        "sha256": "466877e53f0a99da311ac9122c005b75e7feba2ba1914e1f3de389c0fda8fda8",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "9dded4ac3d1fa09276ebcb5b69c28ad6d62075c0c2841fe9f6d321a43bb69b82"
+      },
+      "8": {
+        "file": "heads/s02_k8.safetensors",
+        "sha256": "e8cc394b4364e4e4aac46e5dd34f5111d457a15ef10fb9cd6fea22f09ec50c3d",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "a2498497d6a20dad26ccb36ab498cc36417b2fff2df568cf995db34093a12825"
+      },
+      "16": {
+        "file": "heads/s02_k16.safetensors",
+        "sha256": "d2a19aa26bbae3710c341aa1462c1e0f8c6f4e6501501391cebdedf3dc95141d",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "0d155bb03c42cffa8232c7e388413fbb6a07518bd81b58bc4a6e0ec055401c8a"
+      }
+    },
+    "互花米草": {
+      "4": {
+        "file": "heads/s03_k4.safetensors",
+        "sha256": "5ce330f88ccb401a94852d09b05bdde09b1cadf16c3f7fc5527cfba5b53591ba",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "lr3",
+        "original_sha256": "ee4a448e95fecc7ec557f962d7be0b177b0481258f966bf5dab0383058df25a2"
+      },
+      "8": {
+        "file": "heads/s03_k8.safetensors",
+        "sha256": "12283556c38e09be70d73824ac933df3d6391b0b13cdf1d71fbe0b9b2b0e65b1",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "1bc907da33d7abaf3a694bd764bd2f82d86faa3efa2ef6a74c711558d3c0ecd4"
+      },
+      "16": {
+        "file": "heads/s03_k16.safetensors",
+        "sha256": "75cf6ba74ff52613d1ea462a450df1319250ab3f1581c9431f0b91426aeb10f6",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "lr3",
+        "original_sha256": "2c021dffd3e2bcec3065b165a26aeed5a49a848a23b0e9e64693525f14b34517"
+      }
+    },
+    "刺萼龙葵": {
+      "4": {
+        "file": "heads/s04_k4.safetensors",
+        "sha256": "e415c75dac05b468ff6e05c5ec394cbe7c518a48103c599980e4baae01bc51d3",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "2631dfeeb0440879ed9ca5eac4ff4dcfe8df1f99ac924544b41234febcfdbf13"
+      },
+      "8": {
+        "file": "heads/s04_k8.safetensors",
+        "sha256": "dd09cdcb728b097ad9fcb87044b4d79ba7af4f1b963436859a990abfdd61680f",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "1b06ebb5804f7837e1cb2c68cfefd3e16499028220020e73953765889666192f"
+      },
+      "16": {
+        "file": "heads/s04_k16.safetensors",
+        "sha256": "790fb699f8ec61bda656c0aa23da9505a93c1c758a799be321f3c63f586a3c91",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "da670cc7e2ea4ad0cb6a0737c5ec5b437fbfb50d9b7a8585f5b798ed0f58eb67"
+      }
+    },
+    "凤眼莲": {
+      "4": {
+        "file": "heads/s05_k4.safetensors",
+        "sha256": "36c9769c0efc7894ce39c921034742f599280afa445d13b466d22fddea32d95b",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "a595b9494bc0ef74c55803bc08f97cfbf02a6114dc047de3e64ca4390eb6f1c3"
+      },
+      "8": {
+        "file": "heads/s05_k8.safetensors",
+        "sha256": "a5e043b139bbd0a22a432555498570c24125d54f7488040e410205a255223363",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "28025c26bfaebfead6f80169c5082ff644633a6a4529f65e64a307e0cace9060"
+      },
+      "16": {
+        "file": "heads/s05_k16.safetensors",
+        "sha256": "e7a41f8b2215b7cbc6fc6b5598784a77e89c1692876968d914a861d674be65cf",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "00bb96250c54a221040ede91f73f49ceb6f09de91c1628a5b03ac571ea16bf51"
+      }
+    },
+    "薇甘菊": {
+      "4": {
+        "file": "heads/s06_k4.safetensors",
+        "sha256": "c1c974f873c8d8559d2ac8c146d0886b19cab0fb43505ff6e0671487f757c89e",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "c06fe15ec76662a62f9bed3d7283caf6dd4fd65af03748218c462b0b9d26d83a"
+      },
+      "8": {
+        "file": "heads/s06_k8.safetensors",
+        "sha256": "ad524f343a085def46b032fb07cd8248b2c8da4fd59b1e962e216d83046246c6",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "bd59b33ff3abd0794abdf671b3dea686a96e34e5561840749cb2c4515d88bf4d"
+      },
+      "16": {
+        "file": "heads/s06_k16.safetensors",
+        "sha256": "08adc32acfd76d17512e208ed516c64e68144acc8606475135a6a5193fd9b222",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "807457e5ffee5870cfbe120cf8524081b425e56abec60e8b4fe0c003b2442d6d"
+      }
+    },
+    "长刺蒺藜草": {
+      "4": {
+        "file": "heads/s07_k4.safetensors",
+        "sha256": "5e2476e93c67a7b6767eaf16685491739a2c305e298e20e27e47b7c164538de7",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "fbcaf996c5b69aeed84c0379ba0f07bb38c871bad03e0d24f1e309e2e61c880c"
+      },
+      "8": {
+        "file": "heads/s07_k8.safetensors",
+        "sha256": "57bd0d9bac159bf329de3a55fdb57d427f51d227233766f8af47b497d67f8e50",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "20145b3afb3e2c13866785f0ff4307923dc32a1097feaaf6d0b933384e572058"
+      },
+      "16": {
+        "file": "heads/s07_k16.safetensors",
+        "sha256": "e43bd87109a95194d7963c1d0739be756e598eba99c0e3b9fc4cc3790ba3e43f",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "7dff19e81cda87e782452ae4a6e9c02bc73d816b72b334860a4aa2c509628205"
+      }
+    },
+    "田菁": {
+      "4": {
+        "file": "heads/s08_k4.safetensors",
+        "sha256": "397533ee753aa887789dca3eeaf0716caa773406bd657b1dc8270d7c1f91103c",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "817e1529d464232724fcb3b500128989a278b3e95172fa849a2c0adbc52ac0b2"
+      },
+      "8": {
+        "file": "heads/s08_k8.safetensors",
+        "sha256": "ab18faea3f0f8158e51ff1738fcbee5fad3be521eea64d537e8c6c881ad98d16",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "6c9379661fe5cb265aedcebca70a469a19ea618564d4ba7d710520760d698a8f"
+      },
+      "16": {
+        "file": "heads/s08_k16.safetensors",
+        "sha256": "c055aae07e675ebb8cd1603a751c03d8a1c6ce07914a741660aa568dfce630e1",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "b984b4e292cbf5bf1f44f1b571c5e44d0742e7f87141588e56f06bd40df563c9"
+      }
+    },
+    "加拿大一枝黄花": {
+      "4": {
+        "file": "heads/s09_k4.safetensors",
+        "sha256": "36fd0cc5f5ea5527a60d56d82a9e5517a264934b60e0b74a0dcf62b0a3b8d826",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "ac7821533bf46f44fa939729e9a90890501d3ffa3b2b67f142eb64bafbbbcb58"
+      },
+      "8": {
+        "file": "heads/s09_k8.safetensors",
+        "sha256": "e38f6a9ed9952bcf043c080923b3f13bb64ab74be132cfeb86ba16aecb858f31",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "3160f460c936884acb6f577bf0370fd25bdcd288754054998ee7258bb4b7d250"
+      },
+      "16": {
+        "file": "heads/s09_k16.safetensors",
+        "sha256": "7bd2bb0b2a872f375dc664ae9efa52ff73e088345d4b0bc5bade1bb20d2ed7f5",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "1c4cca85c1489865375f0f04d489fff87479c2b9f3104e72decb33272a6fd453"
+      }
+    },
+    "反枝苋": {
+      "4": {
+        "file": "heads/s10_k4.safetensors",
+        "sha256": "9985cfb03f3d54828578350d857fe768ab80ec34797c7fd8221ee997a13fa022",
+        "config": {
+          "architecture": "linear",
+          "hidden": 128,
+          "dropout": 0.0,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "b45eb43f6915c159056fe6a109fa26440957a9c9441489932bd680ac0b9039ce"
+      },
+      "8": {
+        "file": "heads/s10_k8.safetensors",
+        "sha256": "9daaf1fa218cc3b972b8cab755383c5a739178f4c1638f55f81ee346bf4c330f",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "9ffba68fe07f07f10f7f881f4b77a9be9cd1d989b7fef4f136e83c48c37c4068"
+      },
+      "16": {
+        "file": "heads/s10_k16.safetensors",
+        "sha256": "a11dc14fce02ef369e5c8ab21e953559f85d80d5668b2b03e25427d66e5e80fe",
+        "config": {
+          "architecture": "mlp",
+          "hidden": 128,
+          "dropout": 0.2,
+          "amp": true,
+          "interpolation": "logits"
+        },
+        "arm": "reference",
+        "original_sha256": "00df45a06f0537af445fa6cd44ad6b3bc77bcff841d1c87171e3b1fe891e8093"
+      }
+    }
+  },
+  "alpha": 0.5,
+  "threshold": 0.5,
+  "minimum": 256,
+  "encoder": "timm/vit_large_patch16_dinov3.lvd1689m",
+  "encoder_revision": "30c1109559f65dea34316b0d4842d35c5771fe11"
+}

@@ -1,0 +1,17 @@
+{
+  "task_fraction": 0.9916451537197841,
+  "shown": {
+    "tile": "2023-06-06_0625",
+    "edge": 36626,
+    "foreground": 36982,
+    "fraction": 0.9903736953112325,
+    "rgb": "rgb/2023-06-06_0625.png",
+    "mask": "support_targets/2023-06-06_0625.png",
+    "valid": "valid/600.png",
+    "rgb_sha": "a490ea173d94d2f1fcfe2faaa4d5c2ebb4a80cfc92b2fb4e099861b82a469b66",
+    "mask_sha": "ab97066389dd588a81efd5de17eb968264c65b7ab74e7ed813a353b1477b6c19",
+    "valid_sha": "6638096da6ef967133134f2690275386fb718ff4bd116a7a18180d9b958160f1"
+  },
+  "rule": "Among nonempty support masks, closest individual edge fraction to the pooled support fraction; lexical ID breaks ties.",
+  "radius": "sqrt(HW)/74"
+}

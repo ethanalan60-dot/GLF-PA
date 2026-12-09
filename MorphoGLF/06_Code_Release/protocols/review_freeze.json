@@ -1,0 +1,29 @@
+{
+  "scope": "Four previously selected species, the established 44 development tiles; paired within availability pool and optimization seed. No independent or external data.",
+  "species": [
+    "狐尾藻",
+    "飞机草",
+    "刺萼龙葵",
+    "加拿大一枝黄花"
+  ],
+  "K": [
+    4,
+    8,
+    16
+  ],
+  "optimizer_seed": 731,
+  "salts": [
+    1729,
+    2718,
+    3141
+  ],
+  "selection": [
+    "random",
+    "kcenter"
+  ],
+  "heads": "Archived support-specific head, exact SHA, all purchased masks counted; comparing whole-view prediction from the shared trained head, published matched triangular readout and original GLF-PA.",
+  "review": "Nonoverlapping 256 x 256 cores with >=95% valid. 32 uniform random permutations paired across arms. Score-based contrasts with a common fixed tie-break; entropy, absolute global-local disagreement, area-bias reduction. These are plain orders; the historical diversity/stratified orders are separately reproduced at K16. No reference labels in queue construction.",
+  "area_policy": "On each tile estimate signed excess pixel count from prediction minus foreground probability. Rank the next region by reduction in absolute residual tile bias (in m2) after removing its predicted signed error. Weak secondary utility for uncertainty uses 0.1 times expected misclassification area; update residual after each selected region, using prediction scores only.",
+  "primary": "Per-species pooled first crossing 90% IoU, mean per-tile absolute cover area error across the 44 tiles at each fixed budget. Count and absolute area, with matched entropy, disagreement and random.",
+  "secondary": "Every tile crossing and 85/95, fixed fractions 5/10/15/20/30; exact correction only within valid pixels. Visit counts, support area, physical area uncertainty separated from time. No attained outcome imputed for unreachable targets."
+}

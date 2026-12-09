@@ -12,3 +12,7 @@ python tools/download.py dataset
 按 K16 划分，全库中有 160 张支持图、714 张下游训练图、116 张评价图、111 张排除图。各预算的成员身份以 [逐图划分](../experiments/students/划分/split.json) 为准。多次参加参数比较的评价图属于开发数据。
 
 引用本数据时请注明“GLF-PA 十物种航拍植物斑块数据集，ethanalan60-dot，dataset-v1.0”，并附仓库或版本链接。该自建数据集按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。AqUavplant 与 UAV-SaSeg 的原始影像另由其作者发布。
+
+## MorphoGLF and PlantPatch-10
+
+The ten-species UAV plant patch segmentation dataset is named **PlantPatch-10**. It contains 1,101 manually reviewed tiles from 33 orthomosaics. [Dataset download and terms](https://github.com/ethanalan60-dot/GLF-PA/releases/tag/dataset-v1.0) · [MorphoGLF code and examples](../MorphoGLF/README.md)

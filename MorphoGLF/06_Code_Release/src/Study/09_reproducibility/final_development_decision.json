@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-06T17:01:33.398778+00:00",
+  "primary": "spatial_conditional",
+  "training": "Frozen pretrained DINOv3 ViT-L/16, existing five-view fitted head. Whole + four coarse + nine fine windows at inference, native-size masks. Where the fitted head is linear, average the shared shape-weighted readout and a matched support-only fractional ridge prediction. MLP uses the shared readout alone.",
+  "selection": "Selected on ten-species development data and WeedsGalore official validation only. The archived original support roster and the completed non-ridge five-draw development comparison were available. Full repeated two-head domestic analysis and support-only calibration are confirmatory on repeated support draws on these previously exposed domestic tiles.",
+  "WeedMap": {
+    "split": "RedEdge 004 western support pool (25 possible tiles), 003 eastern 5-m-buffered reserved area. Target labels withheld through selection.",
+    "budgets": [
+      4,
+      8,
+      16
+    ],
+    "rosters": [
+      17,
+      42,
+      73,
+      137,
+      2026
+    ],
+    "optimizer_seeds": [
+      731,
+      17,
+      2026
+    ],
+    "selection": [
+      "random",
+      "appearance farthest"
+    ],
+    "primary": "Pooled foreground IoU over prelocked red-valid east footprint, .5 common threshold. Show matched simple_conditional and single fine, original fixed GLF, ridge, tuned shared anchor, U-Net. Also include models trained at fourteen views and secondary thresholds chosen using support-only held-out folds. Report all matched arms rather than choosing an operating point on 003.",
+    "endpoints": "Area and cover under fixed footprint, tile MAE, negative-tile false positives, fixed-budget review, RGB-visible sensitivity. Within this single field do not infer between-farm variation."
+  },
+  "EWIS1": {
+    "split": "All 88 images in the locked roster, no adaptation using target data. Frozen five-view WeedsGalore K16 source models for draws 17/42/2026 use only MLP, so shared_combined equals spatial_conditional, equal14 equals simple_conditional.",
+    "primary": "Pooled native weed IoU per source draw at threshold .5, report mean and seed SD, matched equal14 and fine and all frozen factorial comparisons. Include cover absolute error in percentage points, fixed-budget review, crop false positives. Source dates grouped for descriptive stratification.",
+    "review": "Use fixed 5, 10, 20% within-image regions as in prediction plan."
+  },
+  "review": "Domestic end-to-end fixed 4/8/16 supports and 90% per-species aggregate and per-image criteria; expected error, entropy, view disagreement and random retained. Complete omissions and corrected error area are distinct endpoints.",
+  "evaluation": "Seal all blind prediction artifacts for a dataset, lists, thresholds and scoring-rule hashes before its first target-label score. Score both datasets once under this designation and archive all valid comparisons irrespective of the result.",
+  "sha256": {
+    "02_methods/linear_consensus.py": "e4b5520a12bbb3870f68bb17fab2364ad7f96f6651985f83b3f40fa56ec71c34",
+    "02_methods/ridge_fusion.py": "8c06c0b39d9a1a657a4a4477f0e3d14fa728a144c80a4cfed0373f314e7ce196",
+    "02_methods/shared_readout.py": "b9f0cf874e8230983ab1de5deb6dd835c12a0916c8c10de3209b50851a5e53a2",
+    "02_methods/unified_fine.py": "08f4c973b08bf10ef076c3a63942266b676b8f3acf859ac4f5ac03affaf6e7b6",
+    "02_methods/boundary_transfer.py": "6f3c64f805f9c88051a4508a60f5e11b4e40c6093ee9a26217ff449552369c78",
+    "02_methods/refine.py": "e9238013d3bce1ef90d5f968c871f4cb2d6d8633248a138cb01defc17f264d32",
+    "02_methods/support_boundary.py": "c3747a3650ea24500cdd021669c9156b85119278b6a1cfb7869e62e38da4dac1",
+    "04_external_experiments/weedmap/split.json": "38c8cca6b3c2922ddd095f7e32927f09db51744f4b7e23012a9d33a7d3efe2b8",
+    "04_external_experiments/weedmap/geography.json": "bd516b2eed3dbfaeef691a6362e02f8c6c39bb2b0319f9746ab25cf75fa3a09a",
+    "04_external_experiments/ewis1/prediction_plan.json": "153bd5ecfc10e119d5044f2b241c5f4a9b8b04417e10d4fd0c6cf40bcf46c841",
+    "04_external_experiments/ewis1/external_roster.csv": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859",
+    "03_internal_experiments/linear_primary/macro.csv": "28f1d5b6f63163a42ce8a0c5e7bb72f110823fc588e9624ddd469b9dab8d3d16",
+    "03_internal_experiments/shared_draw/macro.csv": "60b3d1d08d426046decbf25bf8372d20184ef60ef852e42784a24fbd34b79357",
+    "04_external_experiments/weedsgalore/matched_points/by_draw.csv": "a7721dfd605c1b9e24e4a5dd88149ee894cec62f99a4f07821211fdec8457ad8"
+  }
+}

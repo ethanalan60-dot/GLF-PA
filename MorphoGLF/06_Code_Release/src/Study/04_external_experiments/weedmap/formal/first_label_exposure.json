@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-07T01:22:32.979115+08:00",
+  "seal_sha": "4a03d664a37c691581a1772d77c01016a51de9084338b8194699538c89460557",
+  "official_GT": "003/groundtruth/second001_gt.tif",
+  "policy": "single joint exposure for frozen segmentation and selective-review protocols"
+}

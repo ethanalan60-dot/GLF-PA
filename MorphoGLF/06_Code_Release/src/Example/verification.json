@@ -1,0 +1,24 @@
+{
+  "query_id": "UAV_20250824_114_114_r005120_c002048_1024x1024",
+  "source_model": "baa41ae767d79fb776a446ca4031c0c27dbde22caaa667f792e812c4fe0e2340/head.pt",
+  "source_model_sha256": "343359cd89ad1e54a0ad03e989b756e357276dac2b878ea5f2831730d430c4fe",
+  "readout": "spatial_conditional",
+  "cached": {
+    "different_native_pixels": 7,
+    "valid_pixels": 1048576,
+    "IoU_against_run": 0.9999829938583534,
+    "output_sha256": "2bb25085b6857fcbc7d19e5cf1a0cec78d9cbfa373e3e5b7be9e638966d4b358",
+    "mean_absolute_probability_error": 1.3836650396115147e-05,
+    "maximum_absolute_probability_error": 0.0004405379295349121,
+    "near_threshold": true
+  },
+  "rgb": {
+    "different_native_pixels": 319,
+    "valid_pixels": 1048576,
+    "IoU_against_run": 0.9992252674527328,
+    "output_sha256": "f1b8488cad3a5986712d2974702eb972513c48bd6a47e7a85f3a6a9a59c8b153",
+    "mean_absolute_probability_error": 0.0003866968327201903,
+    "maximum_absolute_probability_error": 0.012325644493103027,
+    "near_threshold": true
+  }
+}

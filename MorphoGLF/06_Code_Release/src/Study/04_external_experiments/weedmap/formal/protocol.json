@@ -1,0 +1,60 @@
+{
+  "selection_decision_sha": "78ff92c2facc700c7d1d5371f2432cc87226daa89d50226c3d786343ccefcf73",
+  "source_scene_archives": "1704ab7fc9a9a67bea6bd9a738cecc6a25044e481a5cbe3e8190327ef57c1b8e",
+  "train_pipeline_sha": "416767b2ab41419cdd2468e2f6f534199c580072dd2e8c7924590b7d4d126ab2",
+  "primary_name": "spatial_conditional",
+  "optimizer_seeds": [
+    731,
+    17,
+    2026
+  ],
+  "support_draws": [
+    17,
+    42,
+    73,
+    137,
+    2026
+  ],
+  "cnn_optimizer_seeds": [
+    731
+  ],
+  "RGB_zero_sensitivity": "Exclude exact all-channel zero pixels from the same spatial footprint",
+  "primary": "cm_shared_combined_ridge_linear_fixed",
+  "primary_review_mask": "cm_shared_combined_ridge_linear_fixed",
+  "queue_directory": "review_final",
+  "comparison": "Compare specified primary model against each strong same-budget baseline by paired 004 support draw. Record every arm.",
+  "units": "The eastern buffered part of a single German sugar-beet field. SD over five support draws reflects selection variability, not site uncertainty.",
+  "split_sha": "38c8cca6b3c2922ddd095f7e32927f09db51744f4b7e23012a9d33a7d3efe2b8",
+  "geography_sha": "bd516b2eed3dbfaeef691a6362e02f8c6c39bb2b0319f9746ab25cf75fa3a09a",
+  "footprint_sha": "0a9dba06233aa6f6c43ec6aeeb4b7ddd87a6f3a0a5c389b4db46cacdd57ea493",
+  "references": [
+    "U-Net-R34",
+    "ridge",
+    "ridge_fine",
+    "aligned",
+    "near_aligned",
+    "fine",
+    "fine_boundary",
+    "fine14",
+    "fine_boundary14"
+  ],
+  "review_rule": "16ab390098207377a32fb5a728b3bcaaf55810f113fc1c63ef4959bb4054e7af",
+  "code": {
+    "wm_blind_dino.py": "0f2ec83de1ddda00a6a4deb0e0b822de89f0425cac72fbd30ba5208ce2e92d8e",
+    "wm_fourteen.py": "188cdbf0d62889bfd8995c8b4c077ec438a2b8d617382390bf86a8c8c008404d",
+    "wm_shared.py": "11b62c191d2749c891741e1fe15fd518c41444933161dd03a3bf1e90265a1482",
+    "external_ridge.py": "f0682c92165488ec8d1a32f11c787ce3a05c60bd3e6ff1ca137f4470084647da",
+    "wm_multiseed_train.py": "1de6c8f18934bde080971d33dc8d36e61e1bf808cd8b92cd8faea5d6cce171e1",
+    "wm_multiseed_infer.py": "0ff785a33a80ce37610066ccd616e0dd817b94adafc77a0ce08b4ac115d5aacd",
+    "wm_queue.py": "2ea52e4f24677ca168d8fcb5254012e39cdaa9487a7f8480fe5d09c153d64868",
+    "wm_native_base.py": "39534bb8f4aba049b4c1ead58491ae966b435f11e1bb5b06bc4084565a3d3422",
+    "wm_final_queue.py": "1288ab9db7b56da893757ec5ef835bf1eb0086b5cc51d27fa0a55391b9a8b56b",
+    "wm_matched_points.py": "999cad50ca0e4b1458cc49956ed38f6c8e05ff630ca9bb826b9d34693d2016a5",
+    "calibration_policy.py": "12a2b17eaac16ccd6f868cfbe4d053d57dda380b9f58440bcceee1f7dab19a63",
+    "wm_score.py": "f105c14e56dbf4d8876bbe969232b0c6b370caf2c4e2dea8cb9a5f401523193e"
+  },
+  "primary_threshold": 0.5,
+  "matched_support_operating_points": "Each arm maximizes its own pooled Jaccard on four support folds over 0.30 to 0.80 in 0.05 increments, tie priority 0.5. This applies to the five-view training primary and main matched comparisons. Other training heads are fixed-point extensions.",
+  "unet_protocol": "b7bfd39a801def4068cc80e190a110a41444484a0de894b8e9f732c16ef9a960",
+  "timestamp": "2026-12-07T01:02:19.277340+08:00"
+}

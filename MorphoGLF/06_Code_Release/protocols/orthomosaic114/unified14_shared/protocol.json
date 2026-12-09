@@ -1,0 +1,53 @@
+{
+  "source": "975635d7203c5ebb439eafcf74b7ee2d987e0582a24dacf351e28de70c16bea3",
+  "support": [
+    "UAV_20250823_050_050_r025600_c008192_1024x1024",
+    "UAV_20230710_107_107_r019456_c007168_1024x1024",
+    "UAV_20230710_108_108_r015360_c015360_1024x1024",
+    "UAV_20250823_111_111_r015360_c018432_1024x1024",
+    "UAV_20250823_050_050_r016384_c005120_1024x1024",
+    "UAV_20230710_108_108_r023552_c009216_1024x1024",
+    "UAV_20250823_111_111_r019456_c015360_1024x1024",
+    "UAV_20230710_109_109_r023552_c021504_1024x1024",
+    "UAV_20230710_109_109_r023552_c014336_1024x1024",
+    "UAV_20230710_109_109_r023552_c011264_1024x1024",
+    "UAV_20230710_107_107_r021504_c016384_1024x1024",
+    "UAV_20250823_111_111_r017408_c024576_1024x1024",
+    "UAV_20250823_111_111_r022528_c014336_1024x1024",
+    "UAV_20230710_107_107_r011264_c011264_1024x1024",
+    "UAV_20250823_050_050_r015360_c003072_1024x1024",
+    "UAV_20250823_111_111_r016384_c018432_1024x1024"
+  ],
+  "shape_share": 0.258112672046235,
+  "head_sha": "da670cc7e2ea4ad0cb6a0737c5ec5b437fbfb50d9b7a8585f5b798ed0f58eb67",
+  "model_seed": 731,
+  "views": [
+    1,
+    4,
+    9
+  ],
+  "decision": 0.5,
+  "components": "native outputs, no component removal for any compared method",
+  "arms": [
+    "aligned",
+    "near_aligned",
+    "equal14",
+    "fine",
+    "fine_direct_anyup",
+    "fine_boundary",
+    "scale_only",
+    "coarse_only",
+    "boundary_only",
+    "combined",
+    "shared_anchor",
+    "shared_near",
+    "shared_scale",
+    "shared_near_scale",
+    "shared_edge_scale",
+    "shared_combined"
+  ],
+  "version": "08f4c973b08bf10ef076c3a63942266b676b8f3acf859ac4f5ac03affaf6e7b6",
+  "shared_version": "b9f0cf874e8230983ab1de5deb6dd835c12a0916c8c10de3209b50851a5e53a2",
+  "readout": "Local 1024 × 1024 footprints. Original central 768 × 768 valid-core ownership and alpha.9 local windows 384 × 384 at offsets 0,320,640. Only 10 independently annotated tile footprints of the full acquisition have a review reference.",
+  "method_scope": "A comparison on one real development acquisition with no K16 source tile from the acquisition."
+}

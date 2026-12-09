@@ -1,0 +1,76 @@
+{
+  "dataset": "EWIS1 v1, 88 external RGB images and all source-coded acquisition groups",
+  "roster_sha": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859",
+  "rgb_headers_sha": "522e6238895c181d7e132f2480b45ae67eace08edefbaa7c2007b717cc093c6e",
+  "geometry_sha": "1217abb5457fc566df3d1bb9cccfd39f5366a1e66d5496bc990ea816d3eca9a3",
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "methods": [
+    "whole",
+    "coarse_local",
+    "fixed_glf",
+    "aligned",
+    "near_aligned",
+    "fine",
+    "equal14",
+    "fine_direct_anyup",
+    "fine_boundary",
+    "scale_only",
+    "coarse_only",
+    "boundary_only",
+    "combined",
+    "shared_anchor",
+    "shared_near",
+    "shared_scale",
+    "shared_near_scale",
+    "shared_edge_scale",
+    "shared_combined"
+  ],
+  "source_checkpoints": {
+    "17": {
+      "head": "AIA_Enhancement\\04_external_experiments\\weedsgalore\\runs\\s17_k16_soft\\head.pt",
+      "head_sha": "a85e852388b113833a0b9cb1f1cf75756fcc0b30c17c95db7847525f42572f9f",
+      "support_shape_share": 0.8660758579494258
+    },
+    "42": {
+      "head": "AIA_Enhancement\\04_external_experiments\\weedsgalore\\runs\\s42_k16_soft\\head.pt",
+      "head_sha": "5af7efeb50adf23563d58accf53993d16936a2343bf5d858517249922ceca49f",
+      "support_shape_share": 0.9925701740241376
+    },
+    "2026": {
+      "head": "AIA_Enhancement\\04_external_experiments\\weedsgalore\\runs\\s2026_k16_soft\\head.pt",
+      "head_sha": "ad6ac5bdbfea60f5c8deb999b2b83d3015a994bcd58e55315205b31dd4fe9134",
+      "support_shape_share": 0.996955396559598
+    }
+  },
+  "candidate_arms": [
+    "combined",
+    "shared_combined"
+  ],
+  "primary_candidate": "The development-selected candidate must be signed externally before any target mask decoding",
+  "primary_comparators": [
+    "equal14",
+    "fine",
+    "fine_direct_anyup",
+    "fine_boundary",
+    "scale_only",
+    "coarse_only",
+    "boundary_only"
+  ],
+  "evaluation": "Three single K16 source support draws; no EWIS1 labels used to fit, tune, or calibrate. All decision rules use threshold 0.5. All native pixels included, no connected-component pruning.",
+  "review": "On each of the two frozen candidate hard masks, use 150 × 150 processed-pixel cores, including edge fragments. Rank isolated-view proposals (maximum of global/coarse-local >=0.35 with >=22 pixels and zero initial foreground overlap) with entropy tie-break, predictive entropy, view disagreement, alternation of proposal and entropy, and 32 reproducible random permutations by scene. Simulate oracle correction of selected regions; analyze survey-equivalent percentages, per-image weed cover error and all patch recovery at least half the area, omitting true patches <256 original pixels for this endpoint only. Budget 5/10/20% per image, rounded upwards. Weed cover MAE uses original native pixels.",
+  "code_sha": {
+    "AIA_Enhancement\\04_external_experiments\\ewis1\\predict.py": "c76a7f4288f812d523bd3fc85551147cdae002dcc74424b364c12b385b643562",
+    "AIA_Enhancement\\04_external_experiments\\ewis1\\prepare.py": "ca36255a3fb0878d1e3f3083a6955d55ab142513bb6940e4c7fafa51887dde57",
+    "AIA_Enhancement\\02_methods\\shared_readout.py": "b9f0cf874e8230983ab1de5deb6dd835c12a0916c8c10de3209b50851a5e53a2",
+    "AIA_Enhancement\\02_methods\\unified_fine.py": "08f4c973b08bf10ef076c3a63942266b676b8f3acf859ac4f5ac03affaf6e7b6",
+    "AIA_Enhancement\\02_methods\\support_boundary.py": "c3747a3650ea24500cdd021669c9156b85119278b6a1cfb7869e62e38da4dac1",
+    "AIA_Enhancement\\02_methods\\boundary_transfer.py": "6f3c64f805f9c88051a4508a60f5e11b4e40c6093ee9a26217ff449552369c78",
+    "AIA_Enhancement\\02_methods\\refine.py": "e9238013d3bce1ef90d5f968c871f4cb2d6d8633248a138cb01defc17f264d32",
+    "AIA_Enhancement\\03_internal_experiments\\occurrence\\proposals.py": "677d6f47ebc30c9ed517cc006acff9915eece18fe3db1c579def593f2682faf3",
+    "AIA_Enhancement\\02_methods\\upstream_anyup\\anyup_multi_backbone.pth": "b6cc407da8986c7e5c9098e61f7531767a9aca8fff20a1bc6c99d488e61aac59"
+  }
+}

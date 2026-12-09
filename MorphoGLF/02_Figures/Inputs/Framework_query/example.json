@@ -1,0 +1,18 @@
+{
+  "tile": "UAV_20231125_117_117_r001024_c009216_1024x1024",
+  "selection": "First query ID in sorted order for the declared K4, pool 1729 milfoil model.",
+  "head": "08cc30252c8884e3ae9486630a807cead6341abbf18e7797efe7a55c1df94053",
+  "head_sha": "e828bbb2053a2cb4b9c2b3fa9967e77926277152543c8d7f45d409cad87a8069",
+  "K": 4,
+  "seed": 731,
+  "query_paths": [
+    "狐尾藻/015_UAV_20231125_117_117_r001024_c009216_1024x1024.png",
+    "狐尾藻/015_UAV_20231125_117_117_r001024_c009216_1024x1024.png",
+    "狐尾藻/015_UAV_20231125_117_117_r001024_c009216_1024x1024.png"
+  ],
+  "component_archive": "08cc30252c8884e3ae9486630a807cead6341abbf18e7797efe7a55c1df94053/UAV_20231125_117_117_r001024_c009216_1024x1024_component_probabilities.npz",
+  "component_sha256": "c80474e2b93744613d5710299bd4110cdd372fefac900f150c86c52ec733f21d",
+  "archive_binding": "08cc30252c8884e3ae9486630a807cead6341abbf18e7797efe7a55c1df94053/ridge_binding.json",
+  "f": 0.0779187228827874,
+  "output_match": true
+}

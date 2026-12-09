@@ -1,0 +1,35 @@
+{
+  "input_sha256": "975635d7203c5ebb439eafcf74b7ee2d987e0582a24dacf351e28de70c16bea3",
+  "head": {
+    "file": "heads/s04_k16.safetensors",
+    "sha256": "790fb699f8ec61bda656c0aa23da9505a93c1c758a799be321f3c63f586a3c91",
+    "config": {
+      "architecture": "mlp",
+      "hidden": 128,
+      "dropout": 0.2,
+      "amp": true,
+      "interpolation": "logits"
+    },
+    "arm": "reference",
+    "original_sha256": "da670cc7e2ea4ad0cb6a0737c5ec5b437fbfb50d9b7a8585f5b798ed0f58eb67"
+  },
+  "tiles": 1302,
+  "crs": "EPSG:32650",
+  "transform": [
+    0.00329126941225968,
+    0.0,
+    688913.6300434807,
+    0.0,
+    -0.0032912694122641116,
+    4821767.88824039,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "elapsed_seconds": 444.61475896835327,
+  "files": {
+    "GLF_PA_K16.tif": "7bf200daa680806e5bbe20d1e250623537d8f77e092dc661f8322094b6491249",
+    "DINOv3_matched_K16.tif": "e0a9519abc6a6c84831070e57ae561a49f58d1301b769a085065dc9390811272",
+    "region_scores.csv.gz": "19bb3d721539c403dd2d0cc44d3f67a601b69810b7e543ccca800ffdbb9fc60e"
+  }
+}

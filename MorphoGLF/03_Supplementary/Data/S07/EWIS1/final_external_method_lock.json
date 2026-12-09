@@ -1,0 +1,16 @@
+{
+  "primary_candidate": "shared_combined",
+  "canonical_method": "spatial_conditional",
+  "equivalence_source_sha": "e4b5520a12bbb3870f68bb17fab2364ad7f96f6651985f83b3f40fa56ec71c34",
+  "selection_record": "09_reproducibility/final_development_decision.json",
+  "selection_record_sha256": "78ff92c2facc700c7d1d5371f2432cc87226daa89d50226c3d786343ccefcf73",
+  "roster_sha256": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859",
+  "prediction_plan_sha256": "153bd5ecfc10e119d5044f2b241c5f4a9b8b04417e10d4fd0c6cf40bcf46c841",
+  "scorer_sha256": "f9d12ab97f9481139f770c74de4876c4ac88a8bfc08de1b7fb10a1cd944f3bf2",
+  "crop_attribution_sha256": "486cc78ac678e8962411e24f21b7e7da177a8a9e6b2486e77de0e6b0cc4d7e31",
+  "endpoint": "Primary: pooled native weed IoU for each existing source K16 support draw; report three-draw mean with seed SD. Historic five-view anchors, equal scale fusion, fine windows, direct AnyUp, boundary-only, all factor arms retained. Agricultural endpoints: per-image absolute cover error, crop pixel false-positive rate, recovery and corrected area under simulated fixed regional review.",
+  "crop_strata": "Separate published filename crop identity and the project-report attribution for 2021 Brunnenfeld. Within-site repeats are identified and are not independent farm replicates.",
+  "examples": "First named maize and first named sorghum capture in sorted roster, seed 17, native central 1500 × 1500 crop. No selection on predicted quality or ground truth.",
+  "target_labels_seen": false,
+  "utc": "2026-12-06T17:02:02.580821+00:00"
+}

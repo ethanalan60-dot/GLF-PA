@@ -1,0 +1,6 @@
+{
+  "unit": "One species mean across 5 support lists x 3 budgets x 3 head seeds. Relative fine-window effect: fine_boundary IoU minus shared_near IoU. No query labels used for support morphology.",
+  "n_taxa": 10,
+  "spearman_by_species": -0.4303030303030303,
+  "note": "Descriptive correlation among fixed taxa, not an independent field sample; external group kept separate."
+}

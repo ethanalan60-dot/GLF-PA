@@ -1,0 +1,242 @@
+[
+  {
+    "path": "archive_replay/check_geospatial.py",
+    "original_sha256": "9f9ff7d96a8cebc59b5931f944b66675638fcb84838088c5615b3f1eb9bc0d07",
+    "release_sha256": "9f9ff7d96a8cebc59b5931f944b66675638fcb84838088c5615b3f1eb9bc0d07"
+  },
+  {
+    "path": "archive_replay/common.py",
+    "original_sha256": "a8390d7bbec048d35b503ae06b3aec640189d92a2226509a0b17a916b495e665",
+    "release_sha256": "a8390d7bbec048d35b503ae06b3aec640189d92a2226509a0b17a916b495e665"
+  },
+  {
+    "path": "archive_replay/strict_weights.py",
+    "original_sha256": "c49d37a92fd8e5db6358dffa5795985118ad90795ea2b3cc57279630546967b3",
+    "release_sha256": "c49d37a92fd8e5db6358dffa5795985118ad90795ea2b3cc57279630546967b3"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/five_draw_plan.py",
+    "original_sha256": "1b6f32616bbcd34d674ad2abe8be2e56e2a46568146d729bbc97e7e45189cfd3",
+    "release_sha256": "1b6f32616bbcd34d674ad2abe8be2e56e2a46568146d729bbc97e7e45189cfd3"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/linear_native.py",
+    "original_sha256": "b000962fc7e34a6cfb45ecb00cc481bbad457fd151752fc2fe46dca77f33f296",
+    "release_sha256": "b000962fc7e34a6cfb45ecb00cc481bbad457fd151752fc2fe46dca77f33f296"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/morphology_analysis.py",
+    "original_sha256": "1fc70dc10e4c34f5ff1b263caf8815f451196b08907a699341fec4f036e15975",
+    "release_sha256": "1fc70dc10e4c34f5ff1b263caf8815f451196b08907a699341fec4f036e15975"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/paired_uncertainty.py",
+    "original_sha256": "e9076dbde7bfcfac7278cfa861675eaa5bda9d0da4a86db47a863c5071abc807",
+    "release_sha256": "e27d0d3d4cada7ccf1e9898ffae0435777d175bec6e8b45756aa9b30f3cd12fc"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/profile_final.py",
+    "original_sha256": "b99c1d341ca44e56095df5b8dbe59f5890aba63fe492b718786b8acb1c10734c",
+    "release_sha256": "b99c1d341ca44e56095df5b8dbe59f5890aba63fe492b718786b8acb1c10734c"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/verify_release.py",
+    "original_sha256": "34bc8029159d82c91c633c315c49b53bcaafe012edb03e0e9b44d7c16dfc922a",
+    "release_sha256": "34bc8029159d82c91c633c315c49b53bcaafe012edb03e0e9b44d7c16dfc922a"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/occurrence/proposals.py",
+    "original_sha256": "677d6f47ebc30c9ed517cc006acff9915eece18fe3db1c579def593f2682faf3",
+    "release_sha256": "677d6f47ebc30c9ed517cc006acff9915eece18fe3db1c579def593f2682faf3"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/release/model_index.csv",
+    "original_sha256": "d101bc39b3932a17ae705adf71aaafa98b85eff0b19ac559a2cc9dba308bf88c",
+    "release_sha256": "8bb564286ff215e6410d9bc2f51e0d1aeec086f321472cea28972abc6dad3633"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/calibrate.py",
+    "original_sha256": "51e8227820aa798bf510a37c931af1701284757dd7807c2bafd17b9ebf9462da",
+    "release_sha256": "c8f18b5391d7d3af7aef6d788c50a1e1816f95bbc1551b8db68ac9ebf47063f2"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/evaluate.py",
+    "original_sha256": "65f4ce25903b81d50ff8d9a330c73cd3b4b57cc900272d004fa6122c82033991",
+    "release_sha256": "e167bd070bcaf1238bd9b9ec62291a3045b1ad86c51d44df95fcc59e93078856"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/evaluate_calibrated.py",
+    "original_sha256": "3db5b8e25402f4c3454f389d9b45bc4ec6d45a22bd0bc1e4a96421c0b81e51a3",
+    "release_sha256": "3db5b8e25402f4c3454f389d9b45bc4ec6d45a22bd0bc1e4a96421c0b81e51a3"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/fourteen.py",
+    "original_sha256": "96c408a792784f6bae5d9e6c80acc7be2d24c6239d7a5dab433fa0aaf1bbad56",
+    "release_sha256": "9739c4b5212cbed0809f0ffcf6a42bb99a6b9eadfe330e2dd97822dcb9645051"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/freeze.json",
+    "original_sha256": "214de406d9c7206d657920addf1a29f5f8748ed559b8f66b3201e59c412df3c7",
+    "release_sha256": "214de406d9c7206d657920addf1a29f5f8748ed559b8f66b3201e59c412df3c7"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/predict.py",
+    "original_sha256": "52a6d68b7523e3b21c68318c007a5525558a6c8af94c387adb6315642083ecc0",
+    "release_sha256": "bdabaee6c6e5fafe3a017e74260bb27a3a0dbc010aa066091b137469a901b135"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/summarize.py",
+    "original_sha256": "7ffb9697d765155699c63e1c2249c9719f38375e9259d68afaec0612b6d78acf",
+    "release_sha256": "7ffb9697d765155699c63e1c2249c9719f38375e9259d68afaec0612b6d78acf"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/calibration_sources/queue_build.py",
+    "original_sha256": "509035504bc96fd88f5b8d9e285676c840d736da9a5af39fe296aac7a8033962",
+    "release_sha256": "509035504bc96fd88f5b8d9e285676c840d736da9a5af39fe296aac7a8033962"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/calibration_sources/risk.py",
+    "original_sha256": "a9415be749e938e7364dec7ec9b4fd654a4458ee6315bca3a4fd75b90a092fd6",
+    "release_sha256": "a9415be749e938e7364dec7ec9b4fd654a4458ee6315bca3a4fd75b90a092fd6"
+  },
+  {
+    "path": "src/Study/03_internal_experiments/review_budget/calibration_sources/settings.py",
+    "original_sha256": "abaf357f2ae8362714416c5dfae9dba193801501e45c62d27d8f202dc44e8b42",
+    "release_sha256": "8c0d3793f3f2bf9ad8057b6636135fc7f30e646ea216a73521c6b91921045e08"
+  },
+  {
+    "path": "src/Study/04_external_experiments/external_ridge.py",
+    "original_sha256": "f0682c92165488ec8d1a32f11c787ce3a05c60bd3e6ff1ca137f4470084647da",
+    "release_sha256": "f0682c92165488ec8d1a32f11c787ce3a05c60bd3e6ff1ca137f4470084647da"
+  },
+  {
+    "path": "src/Study/04_external_experiments/wg_matched_points.py",
+    "original_sha256": "5ea02e1c26f0a26dedffac9d7a78343803594cd86667455d0efc427c434cdb80",
+    "release_sha256": "5ea02e1c26f0a26dedffac9d7a78343803594cd86667455d0efc427c434cdb80"
+  },
+  {
+    "path": "src/Study/04_external_experiments/wm_fourteen.py",
+    "original_sha256": "188cdbf0d62889bfd8995c8b4c077ec438a2b8d617382390bf86a8c8c008404d",
+    "release_sha256": "188cdbf0d62889bfd8995c8b4c077ec438a2b8d617382390bf86a8c8c008404d"
+  },
+  {
+    "path": "src/Study/04_external_experiments/wm_matched_points.py",
+    "original_sha256": "999cad50ca0e4b1458cc49956ed38f6c8e05ff630ca9bb826b9d34693d2016a5",
+    "release_sha256": "999cad50ca0e4b1458cc49956ed38f6c8e05ff630ca9bb826b9d34693d2016a5"
+  },
+  {
+    "path": "src/Study/04_external_experiments/wm_prepare.py",
+    "original_sha256": "79f2fd8e9e1d09c4a481953f885194964481b7083d28e760267e16753515e9e0",
+    "release_sha256": "79f2fd8e9e1d09c4a481953f885194964481b7083d28e760267e16753515e9e0"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/crop_correction.py",
+    "original_sha256": "9ca5517d217672643ab86321b4d07279fbbf7745e1891a08002daa45ae89a789",
+    "release_sha256": "9ca5517d217672643ab86321b4d07279fbbf7745e1891a08002daa45ae89a789"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/external_roster.csv",
+    "original_sha256": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859",
+    "release_sha256": "194018cfd4726d673112a5dc2fe786876adbb05a50db574a6ffa4308a037d859"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/final_external_method_lock.json",
+    "original_sha256": "70df13a06fe8b5ff12decc02b4746b85d97d43c67482ba1be06795186455283f",
+    "release_sha256": "0627e6c3806227cba91649c7054d892946236a194da07909d131e68cffefdb89"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/geometry_roster_protocol.json",
+    "original_sha256": "1217abb5457fc566df3d1bb9cccfd39f5366a1e66d5496bc990ea816d3eca9a3",
+    "release_sha256": "1217abb5457fc566df3d1bb9cccfd39f5366a1e66d5496bc990ea816d3eca9a3"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/predict.py",
+    "original_sha256": "c76a7f4288f812d523bd3fc85551147cdae002dcc74424b364c12b385b643562",
+    "release_sha256": "c76a7f4288f812d523bd3fc85551147cdae002dcc74424b364c12b385b643562"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/prediction_plan.json",
+    "original_sha256": "153bd5ecfc10e119d5044f2b241c5f4a9b8b04417e10d4fd0c6cf40bcf46c841",
+    "release_sha256": "153bd5ecfc10e119d5044f2b241c5f4a9b8b04417e10d4fd0c6cf40bcf46c841"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/prediction_seal.json",
+    "original_sha256": "601b367f439659b21a236c13f4f33d6256ec115c831e5fb9bbe0176bc7bf4def",
+    "release_sha256": "601b367f439659b21a236c13f4f33d6256ec115c831e5fb9bbe0176bc7bf4def"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/prepare.py",
+    "original_sha256": "ca36255a3fb0878d1e3f3083a6955d55ab142513bb6940e4c7fafa51887dde57",
+    "release_sha256": "ca36255a3fb0878d1e3f3083a6955d55ab142513bb6940e4c7fafa51887dde57"
+  },
+  {
+    "path": "src/Study/04_external_experiments/ewis1/score.py",
+    "original_sha256": "f9d12ab97f9481139f770c74de4876c4ac88a8bfc08de1b7fb10a1cd944f3bf2",
+    "release_sha256": "f9d12ab97f9481139f770c74de4876c4ac88a8bfc08de1b7fb10a1cd944f3bf2"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedmap/geography.json",
+    "original_sha256": "bd516b2eed3dbfaeef691a6362e02f8c6c39bb2b0319f9746ab25cf75fa3a09a",
+    "release_sha256": "bd516b2eed3dbfaeef691a6362e02f8c6c39bb2b0319f9746ab25cf75fa3a09a"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedmap/split.json",
+    "original_sha256": "38c8cca6b3c2922ddd095f7e32927f09db51744f4b7e23012a9d33a7d3efe2b8",
+    "release_sha256": "38c8cca6b3c2922ddd095f7e32927f09db51744f4b7e23012a9d33a7d3efe2b8"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedmap/formal/first_label_exposure.json",
+    "original_sha256": "8d5b9867d402d0964cf3692337e925ca5471681eaeb2f0a7d962ba279f992c79",
+    "release_sha256": "8d5b9867d402d0964cf3692337e925ca5471681eaeb2f0a7d962ba279f992c79"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedmap/formal/protocol.json",
+    "original_sha256": "4cf632f409c83c26703c544bbc1643d9c86410565a4064a391f5dc5db8a8e5b2",
+    "release_sha256": "4cf632f409c83c26703c544bbc1643d9c86410565a4064a391f5dc5db8a8e5b2"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedmap/formal/seal.json",
+    "original_sha256": "4a03d664a37c691581a1772d77c01016a51de9084338b8194699538c89460557",
+    "release_sha256": "4a03d664a37c691581a1772d77c01016a51de9084338b8194699538c89460557"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedsgalore/protocol.json",
+    "original_sha256": "4ed59c99ad419c04d40dfa4c33fcd6f9b18100a63905515e67678756ba120522",
+    "release_sha256": "4ed59c99ad419c04d40dfa4c33fcd6f9b18100a63905515e67678756ba120522"
+  },
+  {
+    "path": "src/Study/04_external_experiments/weedsgalore/matched_points/design.json",
+    "original_sha256": "c57c62b4af2b1d5e91e6ed9e20870b5bb2da3f6192a25918fbd291d00a6c348b",
+    "release_sha256": "c57c62b4af2b1d5e91e6ed9e20870b5bb2da3f6192a25918fbd291d00a6c348b"
+  },
+  {
+    "path": "src/Study/05_agricultural_application/geometry_check.py",
+    "original_sha256": "bfa98629db71b70a28641f0c80fd7728ffd012944e4b2e04196208be17c30bf1",
+    "release_sha256": "21213ea2799b4cf5b63e44b8fe610b68dbed16d30d1d5cea1b7d769647eb93a5"
+  },
+  {
+    "path": "src/Study/05_agricultural_application/map114.py",
+    "original_sha256": "700286aab4e5dcc5d091eb9a2ada66078b2b9906c8b0b9de0756d06b304ee825",
+    "release_sha256": "c2298cd3b872460606bb33a444200e9a903165e3b6a420ec708117809d756de5"
+  },
+  {
+    "path": "src/Study/05_agricultural_application/map114_shared.py",
+    "original_sha256": "442675d98e2d9473e53aca92462e27a91ec2074058cf9aa83d4f5e3b6f7e4768",
+    "release_sha256": "442675d98e2d9473e53aca92462e27a91ec2074058cf9aa83d4f5e3b6f7e4768"
+  },
+  {
+    "path": "src/Study/05_agricultural_application/report_map114_shared.py",
+    "original_sha256": "c0a936b2e6b65baac326dfdc1ee177fcb884e627950e6a9bfe70f622edffca19",
+    "release_sha256": "c0a936b2e6b65baac326dfdc1ee177fcb884e627950e6a9bfe70f622edffca19"
+  },
+  {
+    "path": "src/Study/05_agricultural_application/verify_selected114.py",
+    "original_sha256": "bef75b89e5772450770bbeb9ea81641ff12ab742af5440a5be52842fc4661dcd",
+    "release_sha256": "bef75b89e5772450770bbeb9ea81641ff12ab742af5440a5be52842fc4661dcd"
+  },
+  {
+    "path": "src/Study/09_reproducibility/final_development_decision.json",
+    "original_sha256": "78ff92c2facc700c7d1d5371f2432cc87226daa89d50226c3d786343ccefcf73",
+    "release_sha256": "78ff92c2facc700c7d1d5371f2432cc87226daa89d50226c3d786343ccefcf73"
+  }
+]
